@@ -1,4 +1,4 @@
-# Tool for generating fluent builders.
+# Fluent builder generator (under development)
 Java liblary that provides easy way for generating simple object fluent builder, based on fields. Such builder may be very usefull for testing.
 
 ### Advatages:
@@ -72,4 +72,3 @@ public class Sample implements Serializable {
 	/** @formatter:on */
 }
 ```
-
