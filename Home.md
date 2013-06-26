@@ -8,6 +8,7 @@ Java liblary that provides easy way for generating simple object fluent builder,
 
 ### Disadvantages:
 * builder code must be placed inside production classes
+* no support for UPPERCASE package names
 
 ## Examples:
 1. For class
