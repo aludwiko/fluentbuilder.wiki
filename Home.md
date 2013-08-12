@@ -11,37 +11,37 @@ To be more specific, it generate a pair of classes. One of this class is always 
 #### Maven
 Add dependency:
 ```
-		<dependency>
-			<groupId>info.ludwikowski</groupId>
-			<artifactId>fluentbuilder</artifactId>
-			<version>1.0.4</version>
-		</dependency>
+<dependency>
+    <groupId>info.ludwikowski</groupId>
+    <artifactId>fluentbuilder</artifactId>
+    <version>1.0.4</version>
+</dependency>
 ```
 Configure *maven-processor-plugin*
 ```
 <plugin>
-				<groupId>org.bsc.maven</groupId>
-				<artifactId>maven-processor-plugin</artifactId>
-				<version>2.0.5</version>
-				<executions>
-					<execution>
-						<id>generate-fluentbuilders</id>
-						<goals>
-							<goal>process</goal>
-						</goals>
-						<phase>generate-test-sources</phase>
-						<configuration>
-							<compilerArguments>
-							-Adebug=true -AmethodPrefix=z -AbuildMethodName=buduj -AbuilderClassPrefix=Abstrakcyjny -AbuilderClassPostfix=Budowniczy -AignoredClassPrefix=C -AuseIndefineArticles=false
-							</compilerArguments>
-							<processors>
-								<processor>info.ludwikowski.processor.FluentBuilderProcessor</processor>
-							</processors>
-							<outputDirectory>src/test/generated</outputDirectory>
-						</configuration>
-					</execution>
-				</executions>
-    		</plugin>
+    <groupId>org.bsc.maven</groupId>
+    <artifactId>maven-processor-plugin</artifactId>
+    <version>2.0.5</version>
+    <executions>
+        <execution>
+            <id>generate-fluentbuilders</id>
+            <goals>
+                <goal>process</goal>
+            </goals>
+            <phase>generate-test-sources</phase>
+            <configuration>
+                <compilerArguments>
+                -Adebug=true -AmethodPrefix=z -AbuildMethodName=buduj -AbuilderClassPrefix=Abstrakcyjny -AbuilderClassPostfix=Budowniczy -AignoredClassPrefix=C -AuseIndefineArticles=false
+                </compilerArguments>
+                <processors>
+                    <processor>info.ludwikowski.processor.FluentBuilderProcessor</processor>
+                </processors>
+                <outputDirectory>src/test/generated</outputDirectory>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
 ```
 
 
