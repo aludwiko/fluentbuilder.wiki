@@ -48,7 +48,7 @@ Configure *maven-processor-plugin*
 ```
 
 #### Eclipse
-Not recomended, but can be configured in _Project Properties > Java Compiler > Annotation Processing_
+Not recomended for large projects, but can be configured in _Project Properties > Java Compiler > Annotation Processing_
 
 #### Console
 If you don't want, or simple can't, use maven, ant, or mark your classes with additional annotations. You can generate builder classes body to sysout and manually create this classes.
