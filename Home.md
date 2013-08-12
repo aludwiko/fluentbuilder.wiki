@@ -54,6 +54,26 @@ public void shouldCreateRealizedOrder() {
 	assertTrue(order.isRealized());
 }
 ```
+Builder can be extended by custom metods:
+```
+public abstract class OrderBuilder extends AbstractOrderBuilder<OrderBuilder> {
+	public static OrderBuilder anOrder(){
+		return AbstractBuilderFactory.createImplementation(OrderBuilder.class);
+	}	
+	public OrderBuilder realized(){
+		return withRealized(true);
+	}
+}
+
+@Test
+public void shouldCreateRealizedOrder() {
+	// when
+	Order order = anOrder().realized().build();
+	// then
+	assertTrue(order.isRealized());
+}
+```
+
 
 
 
