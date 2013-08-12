@@ -10,71 +10,13 @@ To be more specific, it generate a pair of classes. One of this class is always 
 
 #### Maven
 
+
 #### Ant
-* builder code must be placed inside production classes
-* no support for UPPERCASE package names
 
-## Examples:
-1. For class
-```java
-public class Sample implements Serializable {
+#### Eclipse
 
-	private static final long serialVersionUID = 2631948252607310591L;
-	private final String SOME_CONSTANCE = "SOME_CONSTANCE";
+Not recomended, but can be configured in _Project Properties > Java Compiler > Annotation Processing_
 
-	private int id;
-	private String name;
-}
-```
-usign defalts
-```java
-FluentBuilderGenerator.forClass(Sample.class).printBuilder();
-```
-builder will generatr code to sysout:
-```java
-/** 
- * Fluent builder for Sample
- * @formatter:off
- */
-public static Builder builder() {
-	return new Builder();
-}
+#### Console
 
-public static class Builder {
-
-	private final Sample sample = new Sample();
-
-	public Builder withId(int id) { sample.id = id; return this; }
-	public Builder withName(String name) { sample.name = name; return this; }
-
-	public Sample build() { return sample;}
-}
-/** @formatter:on */
-```
-this code should be placed inside our class:
-```java
-public class Sample implements Serializable {
-	...
-	private int id;
-	private String name;
-	
-	/** 
-	 * Fluent builder for Sample
-	 * @formatter:off
-	 */
-	public static Builder builder() {
-		return new Builder();
-	}
-
-	public static class Builder {
-
-		private final Sample sample = new Sample();
-
-		public Builder withId(int id) { sample.id = id; return this; }
-		public Builder withName(String name) { sample.name = name; return this; }
-
-		public Sample build() { return sample;}
-	}
-	/** @formatter:on */
-}
-```
+### Params description
