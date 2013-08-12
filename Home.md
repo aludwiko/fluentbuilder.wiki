@@ -32,7 +32,8 @@ Configure *maven-processor-plugin*
             <phase>generate-test-sources</phase>
             <configuration>
                 <compilerArguments>
-                -Adebug=true -AmethodPrefix=z -AbuildMethodName=buduj -AbuilderClassPrefix=Abstrakcyjny -AbuilderClassPostfix=Budowniczy -AignoredClassPrefix=C -AuseIndefineArticles=false
+                <!-- additional generator params -->
+                -Adebug=true -AuseIndefineArticles=true
                 </compilerArguments>
                 <processors>
                     <processor>info.ludwikowski.processor.FluentBuilderProcessor</processor>
@@ -43,7 +44,6 @@ Configure *maven-processor-plugin*
     </executions>
 </plugin>
 ```
-
 
 #### Ant
 
