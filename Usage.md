@@ -36,9 +36,18 @@ Configure *maven-processor-plugin*
 ```
 
 #### Ant
+```
+<javac srcdir="${src.dir}" failonerror="false" fork="true">
+	<compilerarg value="-proc:only"/>
+	<compilerarg line="-processor info.ludwikowski.processor.FluentBuilderProcessor"/>
+	<compilerarg line="-s src/test/generated"/>
+	<compilerarg line="-Adebug=true"/>
+	<compilerarg line="-AacceptJavaPersisentceAnnotations=true"/>
+	<classpath refid="classpath"/>
+</javac>
+```
 
 #### Eclipse
-
 Not recomended, but can be configured in _Project Properties > Java Compiler > Annotation Processing_
 
 #### Console
