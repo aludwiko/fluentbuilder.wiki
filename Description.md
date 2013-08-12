@@ -1,6 +1,6 @@
 Generator is basically the annotation processor implementation, which scan classes, looking for `GenerateBuilder` annotation, and create (or update) builder for this class.
 
-To be more specific, it generate a pair of classes. One of this class is always updated during the processing. The second one will be created only once, and you can put there you custom code to extend your builder functionality.
+To be more specific, it generate a pair of classes. One of this class is always updated during the processing. The second one will be created only once, and you can put there you custom code to extend your builder functionality. Initialization of class fields is based on reflections and abstract proxy. 
 
 For class:
 ```
@@ -48,7 +48,7 @@ public void shouldCreateRealizedOrder() {
 	assertTrue(order.isRealized());
 }
 ```
-Builder can be extended by custom metods:
+Builder can be extended by custom metods, which can't be abstract:
 ```
 public abstract class OrderBuilder extends AbstractOrderBuilder<OrderBuilder> {
 	public static OrderBuilder anOrder(){
