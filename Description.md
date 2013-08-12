@@ -58,7 +58,9 @@ public abstract class OrderBuilder extends AbstractOrderBuilder<OrderBuilder> {
 		return withRealized(true);
 	}
 }
-
+```
+Usage:
+```
 @Test
 public void shouldCreateRealizedOrder() {
 	// when
