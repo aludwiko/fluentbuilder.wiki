@@ -1,3 +1,5 @@
+Fluent builder annotations processor driven generator
+
 ## Motivation
 When you are practicing TDD, you often need to prepare some objects for test. When mocks or stubs are not the best choise, or simply the wrong choise, it is nice approach you use fluent builders or assembler. The only disadvantage of those, is the fact, that creating them is a boring job. Let's use generator for this.
 
