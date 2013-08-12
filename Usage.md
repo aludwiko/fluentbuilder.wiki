@@ -51,5 +51,14 @@ Configure *maven-processor-plugin*
 Not recomended, but can be configured in _Project Properties > Java Compiler > Annotation Processing_
 
 #### Console
+If you don't want, or simple can't, use maven, ant, or mark your classes with additional annotations. You can generate builder classes body to sysout and manually create this classes.
+```
+AbstractBuilderGenerator.forClass(Order.class)
+								.withIndefiniteArticles(false)
+								.withVarargsForCollections(false)
+								// join two builders in one class
+								// .printSingleBuilder();
+								.printBuilders();
+```
 
 ### Params description
