@@ -1,7 +1,7 @@
 ## Fluent builder annotations processor driven generator
 
 ### Motivation
-When you are practicing TDD, you often need to prepare some objects for test. When mocks or stubs are not the best choise, or simply the wrong choise, it is nice approach you use fluent builders or assembler. The only disadvantage of those, is the fact, that creating them is a boring job. Let's use generator for this.
+When you are practicing TDD, you often need to prepare some objects for tests. When mocks or stubs are not the best choise, or simply the wrong choise, it is nice approach TO you use fluent builders or assemblers. The only disadvantage of those, is the fact, that creating them is a boring job. Let's use generator for this.
 
 ### [Description](https://github.com/aludwiko/fluentbuilder/wiki/Description)
 ### [Usage](https://github.com/aludwiko/fluentbuilder/wiki/Usage)
