@@ -62,3 +62,14 @@ AbstractBuilderGenerator.forClass(Order.class)
 ```
 
 ### Params description
+* **builderClassPrefix** - default is _Abstract_
+* **builderClassPostfix** - default is _Builder_ 
+* **buildMethodName** - default is _build_
+* **methodPrefix** - default is _with_
+* **generateStaticCreateMethod** - default is _true_, generator aromatically generate builder static create method.
+* **useIndefiniteArticles** - default is _true_, static method for builder creation will have a name as indefinite article of class name, eg. for class _Order_, builder creation method will have _anOrder_ name.
+* **ignoredClassPrefix** - ignored class prefix for builder creation method name, useful for legacy code containing strange prefixes like "I", "C", etc.
+* **staticCreateMethodName** - if not set, generator will produce builder creation method name based on class name (see useIndefiniteArticles, ignoredClassPrefix), otherwise it will use param value as method name.
+* **generateVarargsForCollections** - default is _true_, builder will generate extra methods for collections initialization
+* **acceptJavaPersisentceAnnotations** - defalut is _false_, if true, in addition to `GenerateBuilder` annotation builder will search also for JPA entity annotations.
+* **debug** - default is false, additional information during processing
