@@ -39,6 +39,7 @@ Configure *maven-processor-plugin*
 Note that you need following libliaries on your classpath, to use ant job:
 * cglib-nodep 2.2.2
 * spring-core 3.1.2.RELEASE
+* fluentbuilder 1.0.5 downloaded [here](https://github.com/aludwiko/mvn-repo/tree/master/info/ludwikowski/fluentbuilder)
 ```
 <javac srcdir="${src.dir}" failonerror="false" fork="true">
 	<compilerarg value="-proc:only"/>
