@@ -51,11 +51,15 @@ public void shouldCreateRealizedOrder() {
 Builder can be extended by custom metods (remember not to put them in Abstract*Builder class), which can't be abstract:
 ```
 public abstract class OrderBuilder extends AbstractOrderBuilder<OrderBuilder> {
-	public static OrderBuilder anOrder(){
+	public static OrderBuilder create() {
 		return AbstractBuilderFactory.createImplementation(OrderBuilder.class);
-	}	
-	public OrderBuilder realized(){
-		return withRealized(true);
+	}
+	public OrderBuilder realized() {
+		Order order = targetObject();
+		// invoking real domain method
+		order.orderRealized();
+		// other methods
+		return builder();
 	}
 }
 ```
