@@ -1,4 +1,17 @@
 #### Maven
+Add repository:
+```
+<repositories>
+	<repository>
+		<id>my.mvn.repo</id>
+		<url>https://raw.github.com/aludwiko/mvn-repo/master</url>
+		<snapshots>
+			<enabled>true</enabled>
+			<updatePolicy>always</updatePolicy>
+		</snapshots>
+	</repository>
+</repositories>
+```
 Add dependency:
 ```
 <dependency>
