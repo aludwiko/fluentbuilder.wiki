@@ -1,6 +1,6 @@
-Generator is basically the annotation processor implementation, which scan classes, looking for `GenerateBuilder` (or JPA) annotation, and create (or update) builder for this class.
+Generator is basically the annotation processor implementation, which scan classes, looking for `GenerateBuilder` (or JPA) annotation, and create (or update) builder for this class.To be more specific, it generate a pair of classes. One of this class is always updated during the processing. The second one will be created only once, and you can put there you custom code to extend your builder functionality. Initialization of class fields is based on reflections and abstract proxy. 
 
-To be more specific, it generate a pair of classes. One of this class is always updated during the processing. The second one will be created only once, and you can put there you custom code to extend your builder functionality. Initialization of class fields is based on reflections and abstract proxy. 
+The biggest advantage of this project is that **builders methods not required setters to works**, where almost all known generators use setters. From now on you don't have to ruin your class encapsulation to use builders.
 
 For class:
 ```
