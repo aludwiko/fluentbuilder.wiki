@@ -48,7 +48,7 @@ public void shouldCreateRealizedOrder() {
 	assertTrue(order.isRealized());
 }
 ```
-Builder can be extended by custom metods (remember not to put them in Abstract*Builder class), which can't be abstract:
+Builder can be extended by custom metods (remember not to put them in Abstract*Builder class), which can't be abstract. Those methods can also use domain methods of target class:
 ```
 public abstract class OrderBuilder extends AbstractOrderBuilder<OrderBuilder> {
 	public static OrderBuilder create() {
