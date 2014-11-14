@@ -48,7 +48,7 @@ Configure *maven-processor-plugin*
 </plugin>
 ```
 
-It is also good idea to use *build-helper-maven-plugin* to attach generated sources for test (also works in eclipse when importing existing maven project)
+It is also good idea to use *build-helper-maven-plugin* to attach generated sources for tests (also works in eclipse when importing existing maven project)
 ```
 <plugin>
     <groupId>org.codehaus.mojo</groupId>
