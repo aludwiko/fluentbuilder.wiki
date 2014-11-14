@@ -48,6 +48,29 @@ Configure *maven-processor-plugin*
 </plugin>
 ```
 
+It is also good idea to use *build-helper-maven-plugin* to attach generated sources for test (also works in eclipse when importing existing maven project)
+```
+<plugin>
+    <groupId>org.codehaus.mojo</groupId>
+    <artifactId>build-helper-maven-plugin</artifactId>
+    <version>1.9</version>
+    <executions>
+        <execution>
+            <id>add-test-source</id>
+            <phase>generate-test-sources</phase>
+            <goals>
+                <goal>add-test-source</goal>
+            </goals>
+            <configuration>
+                <sources>
+                    <source>src/test/generated</source>
+                </sources>
+            </configuration>
+        </execution>
+    </executions>
+</plugin>
+```
+
 #### Ant
 Note that you need following libliaries on your classpath, to use ant job:
 * cglib-nodep 2.2.2
