@@ -13,6 +13,7 @@ Add repository:
 </repositories>
 ```
 or [download](https://github.com/aludwiko/mvn-repo/tree/master/info/ludwikowski/fluentbuilder) latest version and install it manually in your maven repository. 
+
 Add dependency:
 ```
 <dependency>
