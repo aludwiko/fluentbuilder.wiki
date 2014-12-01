@@ -113,3 +113,6 @@ AbstractBuilderGenerator.forClass(Order.class)
 * **acceptJavaPersisentceAnnotations** - defalut is _false_, if true, in addition to `GenerateBuilder` annotation builder will search also for JPA entity annotations.
 * **debug** - default is false, additional information during processing
 * **ignoreFields** - (since 1.1.0) semicolon separated lists of regexps that matches fields that should be ignored during builder generation. Useful when you want to skip some technical fields, e.g. from ORM.
+
+#### Examples
+You can find many examples in project [tests](https://github.com/aludwiko/fluentbuilder/tree/master/src/test/java/info/ludwikowski/fluentbuilder/sampletest).
