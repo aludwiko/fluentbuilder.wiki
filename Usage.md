@@ -12,12 +12,13 @@ Add repository:
 	</repository>
 </repositories>
 ```
+or [download](https://github.com/aludwiko/mvn-repo/tree/master/info/ludwikowski/fluentbuilder) latest version and install it manually in your maven repository. 
 Add dependency:
 ```
 <dependency>
     <groupId>info.ludwikowski</groupId>
     <artifactId>fluentbuilder</artifactId>
-    <version>1.0.4</version>
+    <version>1.1.0</version>
 </dependency>
 ```
 Configure *maven-processor-plugin*
