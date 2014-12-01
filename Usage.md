@@ -1,3 +1,11 @@
+* [Maven](https://github.com/aludwiko/fluentbuilder/wiki/Usage#maven)
+* [Ant](https://github.com/aludwiko/fluentbuilder/wiki/Usage#ant)
+* [Eclipse](https://github.com/aludwiko/fluentbuilder/wiki/Usage#eclipse)
+* [Console](https://github.com/aludwiko/fluentbuilder/wiki/Usage#console)
+* [Params description](https://github.com/aludwiko/fluentbuilder/wiki/Usage#params-description)
+* [Examples](https://github.com/aludwiko/fluentbuilder/wiki/Usage#examples)
+
+
 #### Maven
 Add repository:
 ```
