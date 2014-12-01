@@ -112,3 +112,4 @@ AbstractBuilderGenerator.forClass(Order.class)
 * **generateVarargsForCollections** - default is _true_, builder will generate extra methods for collections initialization
 * **acceptJavaPersisentceAnnotations** - defalut is _false_, if true, in addition to `GenerateBuilder` annotation builder will search also for JPA entity annotations.
 * **debug** - default is false, additional information during processing
+* **ignoreFields** - (since 1.1.0) semicolon separated lists of regexps that matches fields that should be ignored during builder generation. Useful when you want to skip some technical fields, e.g. from ORM.
