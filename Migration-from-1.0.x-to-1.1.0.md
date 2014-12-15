@@ -3,8 +3,3 @@ Because of many changes in package structure of the 1.1.0, there are few changes
 `info.ludwikowski`
 to
 `info.ludwikowski.fluentbuilder`
-* [optional] change dependency to fluentbuilder to exclude **cglib**:
-```
-
-
-```
