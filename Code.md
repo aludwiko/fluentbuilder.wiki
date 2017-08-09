@@ -1,2 +1,2 @@
 ## Code architecture:
-![](http://ludwikowski.info/code_architecture.png)
+![](http://aludwik.webd.pl/ludwikowski.info/code_architecture.png)
